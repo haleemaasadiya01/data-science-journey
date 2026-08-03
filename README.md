@@ -9,4 +9,4 @@ Following **Sheryians School's 6-month Data Science roadmap** — this file trac
 
 ## 👩‍💻 Author
 
-Haleema
+*~Haleema Sadiya*
