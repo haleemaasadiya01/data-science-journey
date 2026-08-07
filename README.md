@@ -1,4 +1,4 @@
-# data-science-journey
+# Data Science Journey
 ## 🐍 Python Practice — Daily Problem Solving
 
 This repo contains my daily Python practice questions and solutions, solved as part of my prep for a data science career.
